@@ -2,7 +2,7 @@
 
 A collection of examples and guides demonstrating how to effectively use the Messari API.
 
-Offical docs: https://docs.messari.io/
+Official docs: https://docs.messari.io/
 
 ## What is Messari?
 
@@ -15,7 +15,7 @@ This cookbook contains practical examples and tutorials to help developers:
 - Access cryptocurrency market data
 - Retrieve detailed asset metrics and profiles
 - Pull research articles and market analysis
-- Query token unlock events and vesting schedule
+- Query token unlock events and vesting schedules
 
 All examples are written in Python, making it accessible for both beginners and experienced developers.
 
